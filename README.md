@@ -1,0 +1,2 @@
+# TradePilotAI
+ia signals
